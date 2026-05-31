@@ -1,6 +1,5 @@
 import numpy as np
 
-# 讀取 CSV
 data = np.genfromtxt(
     "Grocery_Inventory_and_Sales_Dataset.csv",
     delimiter=",",
