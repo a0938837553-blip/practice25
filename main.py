@@ -1,5 +1,6 @@
 import numpy as np
 
+# 讀取 CSV
 data = np.genfromtxt(
     "Grocery_Inventory_and_Sales_Dataset.csv",
     delimiter=",",
@@ -19,21 +20,21 @@ sales_volume = np.char.strip(data["Sales_Volume"].astype(str)).astype(float)
 
 inventory_value = stock_quantity * unit_price
 
-print("=== 每個商品總庫存價值 ===")
-for product, value in zip(product_names, inventory_value):
-    print(f"{str(product)}: {value:.2f}")
-
-
 best_index = np.argmax(sales_volume)
-
-print("\n=== 最暢銷商品 ===")
-print("商品名稱：", str(product_names[best_index]))
-print("銷售量：", int(sales_volume[best_index]))
 
 revenue = sales_volume * unit_price
 total_revenue = np.sum(revenue)
 discount_revenue = total_revenue * 0.9
 
-print("\n=== 收入分析 ===")
-print(f"原始收入：{total_revenue:.2f}")
-print(f"9折後收入：{discount_revenue:.2f}")
+with open("analysis_report.txt", "w", encoding="utf-8") as f:
+    f.write("(1).計算每個商品的總庫存價值\n")
+    for product, value in zip(product_names, inventory_value):
+        f.write(f"{str(product)}: {value:.2f}\n")
+
+    f.write(f"\n(2).找出最暢銷\n")
+    f.write(f"商品名稱：{str(product_names[best_index])}\n")
+    f.write(f"銷售量：{int(sales_volume[best_index])}\n")
+
+    f.write(f"\n(3).計算9折後的收入\n")
+    f.write(f"原始收入：{total_revenue:.2f}\n")
+    f.write(f"9折後收入：{discount_revenue:.2f}\n")

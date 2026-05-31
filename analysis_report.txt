@@ -1,0 +1,999 @@
+(1).計算每個商品的總庫存價值
+Sushi Rice: 99.00
+Arabica Coffee: 900.00
+Black Rice: 180.00
+Long Grain Rice: 18.00
+Plum: 148.00
+All-Purpose Flour: 96.25
+Corn Oil: 240.00
+Egg (Goose): 110.00
+Greek Yogurt: 273.00
+Egg (Duck): 43.00
+Long Grain Rice: 99.20
+White Sugar: 182.00
+Rye Bread: 78.00
+Plum: 380.00
+Strawberries: 324.00
+Feta Cheese: 658.00
+Bread Flour: 40.50
+Swiss Cheese: 392.00
+Arabica Coffee: 1100.00
+White Sugar: 130.00
+Spinach: 180.00
+Trout: 588.00
+Green Beans: 162.00
+Cabbage: 88.00
+Parmesan Cheese: 756.00
+Raw Sugar: 46.50
+Egg (Quail): 77.60
+Mushrooms: 432.00
+Oatmeal Biscuit: 80.00
+Pear: 346.50
+Cucumber: 33.25
+Pineapple: 63.00
+Olive Oil: 282.00
+Herbal Tea: 2310.00
+Haddock: 414.00
+Onion: 78.00
+Sushi Rice: 337.50
+Pineapple: 165.60
+Zucchini: 152.50
+Short Grain Rice: 180.00
+Mango: 120.00
+Lemon: 27.60
+Black Coffee: 1260.00
+Butter: 153.00
+Multigrain Bread: 227.50
+Long Grain Rice: 100.50
+Bread Flour: 21.00
+Kiwi: 270.00
+Mango: 460.00
+Sourdough Bread: 164.00
+Short Grain Rice: 184.50
+Orange: 255.00
+Pineapple: 149.60
+White Bread: 230.00
+Green Coffee: 744.00
+Zucchini: 65.00
+Sourdough Bread: 265.50
+Orange: 255.20
+Sardines: 546.00
+Olive Oil: 168.00
+Carrot: 76.50
+Black Tea: 230.00
+Pear: 364.90
+Olive Oil: 600.00
+Ricotta Cheese: 306.00
+Black Coffee: 915.00
+White Tea: 2475.00
+Cucumber: 23.40
+Mozzarella Cheese: 315.00
+Broccoli: 292.00
+Eggplant: 117.00
+Trout: 348.00
+Heavy Cream: 48.00
+Bell Pepper: 427.20
+Onion: 70.00
+Sardines: 534.00
+Mango: 270.00
+Arborio Rice: 90.00
+Potato: 33.60
+Corn Oil: 50.00
+Butter Biscuit: 228.00
+Peas: 297.00
+Cream: 230.00
+Spinach: 98.40
+Sardines: 264.00
+White Sugar: 94.00
+Bread Flour: 31.50
+Cucumber: 153.00
+Swiss Cheese: 232.00
+Peanut Oil: 256.00
+Blueberries: 660.00
+Chocolate Biscuit: 375.00
+Cheese: 477.00
+Palm Oil: 77.40
+Eggplant: 222.00
+Garlic: 189.00
+Jasmine Rice: 432.25
+Rice Flour: 104.00
+Zucchini: 107.50
+Multigrain Bread: 179.20
+Ricotta Cheese: 396.00
+Bread Flour: 126.00
+Cottage Cheese: 185.00
+Whipped Cream: 116.00
+Almond Flour: 123.50
+Lemon: 157.50
+Tilapia: 665.00
+Lettuce: 116.00
+Peanut Oil: 228.00
+Sardines: 198.00
+Arabica Coffee: 1240.00
+Coconut: 445.00
+Cod: 184.00
+Banana: 5512.08
+Black Rice: 524.60
+Pomegranate: 360.00
+Pineapple: 245.00
+Peach: 188.00
+Arborio Rice: 427.50
+Plum: 77.00
+Sushi Rice: 81.70
+Arabica Coffee: 1554.00
+Pear: 274.50
+Sourdough Bread: 136.00
+Pear: 130.50
+Heavy Cream: 58.80
+White Rice: 36.00
+Cauliflower: 128.00
+Canola Oil: 209.30
+Avocado Oil: 990.00
+Bread Flour: 51.00
+Gouda Cheese: 700.00
+Black Rice: 474.00
+Greek Yogurt: 186.00
+Tuna: 450.00
+Buttermilk: 117.50
+Orange: 45.00
+Pomegranate: 114.00
+Tuna: 1044.00
+Sour Cream: 44.00
+Rice Flour: 198.00
+Long Grain Rice: 39.00
+Bell Pepper: 315.00
+Bell Pepper: 225.00
+Pineapple: 192.50
+Cod: 248.00
+Green Tea: 504.00
+Sardines: 438.00
+Sourdough Bread: 48.00
+Short Grain Rice: 159.00
+Powdered Sugar: 170.00
+Swiss Cheese: 648.00
+Tuna: 1656.00
+Cucumber: 55.80
+Eggplant: 93.00
+Garlic: 532.00
+Vegetable Oil: 114.00
+Whipped Cream: 368.00
+Cheddar Cheese: 792.00
+Coconut: 495.00
+Egg (Turkey): 110.00
+Herbal Tea: 1488.00
+Sesame Oil: 175.50
+Black Rice: 209.10
+Orange: 123.00
+Black Tea: 280.00
+Asparagus: 110.00
+Palm Oil: 72.00
+Swiss Cheese: 400.00
+Mango: 427.20
+Egg (Turkey): 190.00
+Whole Wheat Flour: 184.25
+Robusta Coffee: 620.00
+Watermelon: 225.00
+Green Coffee: 937.50
+Cream: 72.50
+Oatmeal Biscuit: 170.00
+Green Tea: 120.00
+Anchovies: 880.00
+Cheddar Cheese: 360.00
+Avocado Oil: 100.00
+Arabica Coffee: 441.00
+Trout: 900.00
+Cod: 448.00
+Rye Bread: 207.00
+Basmati Rice: 252.00
+White Sugar: 48.00
+Sourdough Bread: 135.00
+White Tea: 900.00
+White Bread: 232.50
+Mozzarella Cheese: 672.00
+Peanut Oil: 240.00
+Gouda Cheese: 679.00
+Chocolate Biscuit: 55.00
+Pomegranate: 84.00
+Sunflower Oil: 220.00
+Jasmine Rice: 114.00
+Haddock: 837.00
+Black Rice: 408.00
+Rye Bread: 78.40
+Lime: 42.00
+Pomegranate: 552.00
+Robusta Coffee: 680.00
+Multigrain Bread: 161.00
+Cucumber: 82.25
+Olive Oil: 312.00
+Mushrooms: 306.00
+Egg (Goose): 35.00
+Greek Yogurt: 3172.54
+Peach: 160.00
+White Tea: 1275.00
+Sushi Rice: 327.25
+Strawberries: 182.90
+Mushrooms: 227.50
+Broccoli: 124.00
+White Bread: 140.00
+Greek Yogurt: 270.00
+Canola Oil: 181.70
+Lime: 58.00
+Canola Oil: 105.80
+Blueberries: 420.00
+Mozzarella Cheese: 115.20
+Tuna: 1602.00
+White Tea: 500.00
+Black Coffee: 555.00
+Bread Flour: 145.50
+Feta Cheese: 686.00
+Kiwi: 222.00
+Digestive Biscuit: 388.00
+Arabica Coffee: 1940.00
+Lemon: 225.00
+Arabica Coffee: 920.00
+Broccoli: 160.00
+Kale: 308.00
+Bread Flour: 93.00
+Herbal Tea: 1770.00
+Blueberries: 230.00
+Digestive Biscuit: 156.00
+Gouda Cheese: 476.00
+Almond Flour: 712.50
+Chocolate Biscuit: 480.00
+Haddock: 153.00
+Egg (Duck): 23.00
+Peach: 60.00
+Mackerel: 532.50
+Egg (Goose): 242.50
+Zucchini: 72.50
+Bell Pepper: 211.60
+Cheese: 722.00
+Zucchini: 147.50
+Orange: 285.20
+Kiwi: 168.00
+Coconut: 95.00
+Butter: 255.00
+Bread Flour: 85.50
+Broccoli: 380.00
+Sushi Rice: 378.00
+Rice Flour: 62.00
+Pear: 184.50
+Feta Cheese: 679.00
+Milk: 43.00
+Palm Oil: 133.20
+Bread Flour: 105.00
+Cheese: 634.80
+Carrot: 100.50
+Short Grain Rice: 54.00
+Arabica Coffee: 462.00
+Grapes: 484.00
+Tilapia: 546.00
+Olive Oil: 498.00
+Robusta Coffee: 441.00
+Peas: 147.00
+Brown Rice: 42.50
+Buttermilk: 124.80
+Mushrooms: 474.00
+Palm Oil: 63.00
+Cucumber: 136.80
+Swiss Cheese: 744.00
+Halibut: 800.00
+Trout: 218.50
+Vegetable Oil: 140.00
+Digestive Biscuit: 360.00
+Digestive Biscuit: 308.00
+Apricot: 190.00
+Tilapia: 651.00
+Evaporated Milk: 46.00
+Green Tea: 387.60
+Heavy Cream: 228.00
+Papaya: 265.50
+Blueberries: 890.00
+Blueberries: 530.00
+Plum: 42.90
+Yogurt: 103.25
+Onion: 68.00
+Tuna: 450.00
+Anchovies: 810.00
+Apple: 283.50
+Watermelon: 213.00
+Cauliflower: 130.00
+Greek Yogurt: 78.00
+Haddock: 756.00
+Blueberries: 280.00
+Strawberries: 564.00
+Kiwi: 282.00
+Coconut Sugar: 100.00
+Tomato: 210.00
+Cheese: 900.00
+Milk: 74.00
+Green Coffee: 324.00
+Eggplant: 273.00
+Grapes: 451.00
+Bread Flour: 126.00
+Halibut: 360.00
+Sourdough Bread: 54.00
+Black Rice: 552.50
+Butter Biscuit: 198.00
+Tilapia: 413.00
+Grapes: 121.00
+Gouda Cheese: 469.00
+Cheese: 702.00
+Lemon: 176.40
+Heavy Cream: 252.00
+White Bread: 75.00
+Arabica Coffee: 720.00
+Grapes: 484.00
+Banana: 5112.90
+Broccoli: 120.00
+Green Beans: 62.00
+Cod: 128.00
+White Sugar: 28.00
+Tomato: 110.00
+Long Grain Rice: 103.50
+Long Grain Rice: 106.50
+Carrot: 147.20
+Peanut Oil: 196.00
+Pomegranate: 312.00
+Egg (Turkey): 140.00
+Strawberries: 97.60
+Zucchini: 130.00
+Trout: 1046.50
+Mango: 272.60
+Halibut: 940.00
+Rye Bread: 150.00
+Sour Cream: 172.00
+Cheddar Cheese: 605.20
+Egg (Turkey): 47.50
+Swiss Cheese: 560.00
+Eggplant: 291.00
+Sunflower Oil: 217.50
+White Tea: 1450.00
+Coconut: 80.00
+Pineapple: 227.50
+Basmati Rice: 67.50
+Bell Pepper: 337.50
+Vanilla Biscuit: 440.00
+Orange: 239.40
+Eggplant: 51.00
+Evaporated Milk: 121.60
+Whipped Cream: 304.00
+Sesame Oil: 500.50
+Cream: 45.00
+Coconut Sugar: 255.00
+Asparagus: 340.00
+Wild Rice: 460.00
+Long Grain Rice: 147.00
+Onion: 100.00
+Salmon: 1320.00
+Potato: 31.20
+Green Coffee: 516.00
+Powdered Sugar: 115.00
+Cauliflower: 46.55
+Kale: 244.00
+Garlic: 301.00
+Green Tea: 680.00
+Green Tea: 272.00
+Green Tea: 704.00
+Cottage Cheese: 445.00
+Wild Rice: 260.00
+Pear: 117.00
+Peach: 148.00
+Yogurt: 133.00
+Feta Cheese: 560.00
+Sweet Potato: 200.00
+Butter: 65.10
+Coconut Oil: 165.00
+Apple: 150.50
+Mushrooms: 210.80
+Mackerel: 615.00
+Whole Wheat Bread: 59.50
+Sushi Rice: 171.00
+Cod: 520.00
+Papaya: 202.50
+Egg (Goose): 87.50
+Bread Flour: 144.00
+Coconut: 280.00
+Ricotta Cheese: 294.00
+Raw Sugar: 150.00
+Haddock: 270.00
+Papaya: 90.00
+Sesame Oil: 552.50
+Green Beans: 180.60
+Sourdough Bread: 260.00
+Cottage Cheese: 335.00
+Ricotta Cheese: 528.00
+Robusta Coffee: 140.00
+Tilapia: 569.50
+Feta Cheese: 518.00
+Cheddar Cheese: 189.00
+Butter Biscuit: 132.00
+Ricotta Cheese: 546.00
+Multigrain Bread: 297.50
+Peas: 36.00
+Pomegranate: 258.00
+Yogurt: 161.00
+Watermelon: 69.00
+Egg (Duck): 77.00
+Sweet Potato: 130.00
+Banana: 1255.42
+Swiss Cheese: 160.00
+Cheddar Cheese: 279.00
+Butter: 104.40
+Black Tea: 295.00
+Long Grain Rice: 16.50
+Black Coffee: 372.00
+Haddock: 675.00
+Black Coffee: 165.00
+Anchovies: 600.00
+Lemon: 218.40
+Egg (Goose): 107.50
+Bread Flour: 37.50
+Parmesan Cheese: 1132.80
+Mackerel: 225.00
+Arborio Rice: 252.00
+Whole Wheat Bread: 318.50
+White Sugar: 54.00
+Buttermilk: 68.60
+Sour Cream: 368.00
+Tuna: 666.00
+Powdered Sugar: 70.00
+Tilapia: 210.00
+Arabica Coffee: 1960.00
+Lemon: 162.50
+Rice Flour: 84.00
+Lemon: 157.50
+Broccoli: 340.00
+Egg (Duck): 44.00
+Plum: 104.00
+Coconut Sugar: 245.00
+Pomegranate: 354.00
+Raw Sugar: 28.50
+Eggplant: 141.00
+Grapes: 539.00
+Watermelon: 153.00
+Anchovies: 1000.00
+Yogurt: 93.50
+Whipped Cream: 56.00
+Egg (Quail): 23.20
+Chocolate Biscuit: 500.00
+Ricotta Cheese: 294.00
+Vegetable Oil: 150.00
+Heavy Cream: 336.20
+Cottage Cheese: 326.40
+Corn Oil: 175.00
+Salmon: 735.00
+Mackerel: 667.50
+Cheese: 792.00
+Green Tea: 312.00
+Cauliflower: 217.50
+Oatmeal Biscuit: 465.00
+Egg (Turkey): 55.20
+Vanilla Biscuit: 517.00
+Digestive Biscuit: 152.00
+Evaporated Milk: 22.00
+White Tea: 1518.00
+Avocado Oil: 500.00
+Egg (Goose): 225.00
+Arborio Rice: 387.00
+Cauliflower: 215.00
+Almond Flour: 513.00
+Watermelon: 81.00
+Rye Bread: 150.00
+Onion: 136.00
+Sourdough Bread: 92.40
+Cheese: 460.00
+Bell Pepper: 114.40
+White Tea: 1550.00
+Broccoli: 316.00
+Peach: 292.00
+Carrot: 26.10
+Kale: 316.00
+Arabica Coffee: 460.00
+Milk: 18.00
+Sunflower Oil: 60.00
+Watermelon: 159.00
+Yogurt: 148.75
+Sesame Oil: 97.50
+Anchovies: 660.00
+Corn Oil: 42.50
+Grapes: 71.50
+Digestive Biscuit: 136.00
+Swiss Cheese: 680.00
+Cabbage: 12.00
+Oatmeal Biscuit: 410.00
+Sourdough Bread: 284.00
+Mozzarella Cheese: 406.00
+Rice Flour: 30.00
+Pineapple: 238.00
+White Sugar: 26.00
+Sesame Oil: 292.50
+Egg (Goose): 98.00
+Black Coffee: 961.00
+Peanut Oil: 316.00
+Peas: 225.00
+Almond Flour: 722.00
+Canola Oil: 220.80
+Canola Oil: 158.70
+Butter: 144.00
+Cream: 196.80
+Zucchini: 107.50
+Green Coffee: 1080.00
+Milk: 11.70
+Cabbage: 62.00
+Coconut Sugar: 85.00
+Sesame Oil: 650.00
+All-Purpose Flour: 94.50
+Whipped Cream: 401.80
+Herbal Tea: 610.00
+Haddock: 387.00
+Green Coffee: 348.00
+Grapes: 203.50
+Cheddar Cheese: 756.50
+Basmati Rice: 114.40
+White Tea: 2275.00
+Ricotta Cheese: 310.00
+Trout: 1176.00
+Egg (Duck): 37.00
+White Bread: 195.00
+Cauliflower: 122.40
+Arabica Coffee: 1480.00
+Pineapple: 63.00
+Cauliflower: 235.60
+Egg (Turkey): 97.50
+Peas: 144.00
+Strawberries: 342.20
+Greek Yogurt: 117.00
+Papaya: 369.60
+Sardines: 180.00
+Sesame Oil: 91.00
+Powdered Sugar: 52.50
+Jasmine Rice: 80.75
+Cauliflower: 85.00
+Jasmine Rice: 266.00
+Plum: 249.60
+Grapes: 478.50
+Papaya: 108.00
+Sushi Rice: 197.40
+Digestive Biscuit: 244.00
+Rye Bread: 134.40
+Chocolate Biscuit: 185.00
+Arabica Coffee: 900.00
+Bread Flour: 130.50
+Almond Flour: 351.50
+Robusta Coffee: 607.70
+Pomegranate: 372.00
+Yogurt: 107.10
+Grapes: 209.00
+Mackerel: 570.00
+Egg (Quail): 27.20
+Eggplant: 75.00
+Egg (Turkey): 215.00
+Oatmeal Biscuit: 205.00
+Cauliflower: 192.50
+Egg (Duck): 41.00
+Orange: 129.80
+Avocado Oil: 530.00
+Chocolate Biscuit: 340.00
+Swiss Cheese: 768.00
+Garlic: 231.00
+Cauliflower: 82.50
+Watermelon: 270.00
+Brown Rice: 77.50
+Asparagus: 460.00
+Cauliflower: 165.00
+Anchovies: 830.00
+Mango: 420.00
+Haddock: 684.00
+Pomegranate: 156.00
+Green Coffee: 762.50
+Evaporated Milk: 28.50
+Apricot: 365.00
+Whole Wheat Flour: 108.65
+Avocado Oil: 140.00
+Mango: 495.00
+Asparagus: 400.00
+Eggplant: 147.00
+Grapes: 137.50
+Sesame Oil: 253.50
+Orange: 272.60
+Sardines: 66.00
+Peanut Oil: 84.00
+Kiwi: 216.60
+Palm Oil: 104.40
+Plum: 327.25
+Cauliflower: 157.50
+Coconut Oil: 270.00
+Cherry: 240.00
+Cauliflower: 142.50
+Vegetable Oil: 36.00
+Tuna: 288.00
+Buttermilk: 97.50
+Lemon: 144.55
+Salmon: 1185.00
+Egg (Quail): 62.40
+Sushi Rice: 93.50
+Egg (Chicken): 2.00
+Arborio Rice: 153.00
+Heavy Cream: 296.00
+Sushi Rice: 43.00
+Basmati Rice: 49.50
+Grapes: 544.50
+Swiss Cheese: 512.00
+Pear: 258.10
+Corn Oil: 65.00
+Raw Sugar: 108.00
+Mozzarella Cheese: 255.60
+Mushrooms: 144.00
+Onion: 32.00
+Banana: 545.61
+Zucchini: 222.50
+Cherry: 456.00
+Herbal Tea: 1830.00
+Short Grain Rice: 168.00
+Cream: 49.35
+Grapes: 324.50
+Green Coffee: 240.00
+Rye Bread: 297.00
+Green Tea: 192.00
+Sushi Rice: 339.30
+Egg (Duck): 52.00
+Spinach: 110.25
+Apricot: 445.00
+Kiwi: 365.40
+Black Rice: 306.25
+Green Tea: 208.00
+Egg (Quail): 74.40
+Papaya: 348.30
+Heavy Cream: 296.00
+Black Tea: 95.00
+Short Grain Rice: 192.00
+Bell Pepper: 220.50
+Parmesan Cheese: 1188.00
+Buttermilk: 147.00
+Cabbage: 81.00
+Haddock: 711.00
+Egg (Chicken): 4.40
+Brown Rice: 127.50
+Arabica Coffee: 1300.00
+Whipped Cream: 220.00
+White Rice: 32.40
+Parmesan Cheese: 444.00
+Salmon: 1320.00
+Pineapple: 70.00
+Bread Flour: 148.50
+Asparagus: 220.80
+Wild Rice: 190.00
+Yogurt: 21.00
+Buttermilk: 175.95
+Egg (Duck): 63.00
+Asparagus: 366.60
+White Bread: 180.00
+Wild Rice: 580.00
+Egg (Goose): 220.00
+White Rice: 97.20
+Powdered Sugar: 160.00
+Milk: 12.00
+Mango: 317.20
+Oatmeal Biscuit: 140.00
+Spinach: 57.50
+Blueberries: 870.00
+Robusta Coffee: 590.00
+Watermelon: 39.00
+Pomegranate: 486.00
+White Bread: 152.50
+Carrot: 120.00
+Brown Rice: 97.50
+Cabbage: 4591.95
+Egg (Goose): 150.00
+Sour Cream: 90.20
+Almond Flour: 750.50
+Broccoli: 188.00
+Jasmine Rice: 95.00
+Gouda Cheese: 287.00
+Tilapia: 322.00
+Palm Oil: 120.60
+Arborio Rice: 229.50
+White Sugar: 84.00
+Sesame Oil: 552.50
+Sunflower Oil: 57.50
+Bell Pepper: 378.00
+Greek Yogurt: 1192.24
+White Bread: 155.00
+Egg (Goose): 162.50
+Lime: 36.00
+Egg (Chicken): 14.00
+Vegetable Oil: 46.00
+Jasmine Rice: 123.50
+Robusta Coffee: 200.00
+Mozzarella Cheese: 396.00
+Whole Wheat Flour: 225.50
+Salmon: 1095.00
+White Tea: 2025.00
+Onion: 40.00
+Black Coffee: 1170.00
+Butter Biscuit: 504.00
+Corn Oil: 80.00
+Coconut Oil: 450.00
+Evaporated Milk: 140.00
+Bell Pepper: 405.00
+Lettuce: 200.00
+Brown Rice: 222.50
+Whole Wheat Flour: 102.60
+Rye Bread: 183.00
+Orange: 225.00
+Multigrain Bread: 278.40
+Bread Flour: 106.50
+Haddock: 882.00
+Green Beans: 38.00
+Coconut: 425.00
+Apple: 248.50
+Brown Rice: 110.00
+Rice Flour: 50.00
+Peanut Oil: 96.00
+Anchovies: 440.00
+Powdered Sugar: 157.50
+Palm Oil: 124.20
+Tuna: 1584.00
+Robusta Coffee: 740.00
+Bell Pepper: 441.00
+Egg (Chicken): 4.40
+Apricot: 275.00
+Ricotta Cheese: 585.60
+Feta Cheese: 637.00
+Digestive Biscuit: 160.00
+Salmon: 780.00
+Lettuce: 44.00
+Black Rice: 622.30
+Whole Wheat Flour: 162.25
+Chocolate Biscuit: 495.00
+Black Tea: 95.40
+Watermelon: 174.00
+Black Rice: 189.00
+Papaya: 436.50
+Egg (Goose): 122.50
+Cheddar Cheese: 630.00
+Blueberries: 400.00
+Corn Oil: 187.50
+Strawberries: 156.00
+Arabica Coffee: 260.00
+Plum: 44.00
+Salmon: 1470.00
+Broccoli: 140.00
+Mackerel: 337.50
+Kale: 188.00
+Sesame Oil: 578.50
+Black Coffee: 495.00
+Apricot: 450.00
+Jasmine Rice: 209.00
+Wild Rice: 399.75
+Potato: 86.40
+Egg (Goose): 172.80
+Black Coffee: 600.00
+Whole Wheat Bread: 126.00
+Vegetable Oil: 102.00
+Black Coffee: 1296.30
+Pear: 355.50
+Tilapia: 95.20
+Orange: 243.00
+Lime: 150.00
+Gouda Cheese: 336.00
+Onion: 100.00
+Haddock: 99.00
+Almond Flour: 703.00
+Tomato: 27.50
+Heavy Cream: 340.00
+Cauliflower: 142.50
+Lime: 142.50
+Egg (Turkey): 148.05
+White Tea: 883.75
+Cabbage: 24.00
+Jasmine Rice: 251.75
+Butter Biscuit: 444.00
+Brown Rice: 197.50
+Bread Flour: 81.00
+Palm Oil: 79.20
+Almond Flour: 731.50
+Apricot: 210.00
+Sweet Potato: 88.00
+Sour Cream: 324.00
+Black Rice: 575.00
+Salmon: 1170.00
+Heavy Cream: 357.00
+Pomegranate: 390.00
+Olive Oil: 216.00
+Potato: 31.20
+Sunflower Oil: 97.50
+White Sugar: 78.00
+Cabbage: 83.00
+Cucumber: 50.40
+Tuna: 1530.00
+Lime: 152.00
+Tomato: 250.00
+Pomegranate: 102.00
+Anchovies: 510.00
+Grapes: 297.00
+Sourdough Bread: 376.00
+Asparagus: 170.00
+Herbal Tea: 810.00
+All-Purpose Flour: 87.50
+Almond Flour: 807.50
+Rice Flour: 48.00
+Halibut: 1640.00
+Apple: 59.50
+Canola Oil: 57.50
+Tilapia: 392.00
+Evaporated Milk: 144.00
+Mushrooms: 409.50
+Grapes: 165.00
+Onion: 78.00
+Pineapple: 49.00
+Carrot: 111.00
+Parmesan Cheese: 749.70
+Peach: 188.00
+Egg (Turkey): 105.00
+Tomato: 80.00
+Lettuce: 176.00
+Yogurt: 140.00
+Orange: 108.00
+Bread Flour: 16.50
+Peach: 160.00
+Bread Flour: 94.50
+Raw Sugar: 135.00
+Multigrain Bread: 152.75
+Digestive Biscuit: 116.00
+Peach: 376.00
+Mango: 156.80
+Plum: 160.00
+Egg (Goose): 125.00
+Cod: 576.00
+Pomegranate: 132.00
+Chocolate Biscuit: 115.00
+Halibut: 700.00
+Cucumber: 21.00
+Cheddar Cheese: 774.00
+Mackerel: 682.50
+Evaporated Milk: 46.00
+Onion: 196.00
+Cherry: 232.00
+Coconut: 160.00
+Pear: 378.00
+Yogurt: 150.50
+Black Rice: 68.20
+Whole Wheat Flour: 165.00
+Whole Wheat Bread: 203.00
+Ricotta Cheese: 384.00
+Canola Oil: 43.70
+Cherry: 344.00
+Peanut Oil: 152.00
+Buttermilk: 175.00
+Asparagus: 90.00
+Brown Rice: 115.00
+Arabica Coffee: 1599.00
+Canola Oil: 121.90
+Haddock: 603.00
+Egg (Chicken): 7.20
+Whole Wheat Flour: 107.25
+Sweet Potato: 190.00
+Almond Flour: 114.00
+Wild Rice: 980.00
+Jasmine Rice: 237.50
+Zucchini: 245.00
+Corn Oil: 70.00
+Cucumber: 120.60
+Onion: 40.00
+Trout: 777.20
+Egg (Quail): 75.20
+Black Tea: 225.00
+Anchovies: 860.00
+Wild Rice: 702.00
+Green Beans: 65.10
+Butter Biscuit: 72.00
+Gouda Cheese: 497.00
+Anchovies: 640.00
+Coconut Oil: 445.00
+Sesame Oil: 325.00
+Mango: 265.00
+Haddock: 171.00
+Broccoli: 356.00
+Cod: 768.00
+Parmesan Cheese: 624.00
+Sesame Oil: 630.50
+Halibut: 1760.00
+Jasmine Rice: 156.75
+Jasmine Rice: 465.50
+Peach: 180.00
+White Rice: 144.00
+Halibut: 1360.00
+Apricot: 450.00
+Trout: 1068.00
+Cucumber: 68.40
+Green Beans: 207.90
+Powdered Sugar: 158.40
+Pomegranate: 396.00
+Bread Flour: 96.00
+Black Rice: 108.00
+Whole Wheat Flour: 236.50
+Black Tea: 164.50
+Green Beans: 52.00
+Parmesan Cheese: 960.00
+Zucchini: 157.50
+Vanilla Biscuit: 489.50
+Sweet Potato: 160.00
+Vegetable Oil: 82.00
+Chocolate Biscuit: 265.00
+Haddock: 549.00
+Egg (Duck): 70.00
+Mango: 365.00
+Kale: 240.00
+Pomegranate: 528.00
+Cauliflower: 237.50
+Powdered Sugar: 117.50
+Mozzarella Cheese: 168.00
+Anchovies: 930.00
+Sunflower Oil: 200.00
+Apple: 269.50
+Green Beans: 84.00
+Egg (Turkey): 230.00
+Mushrooms: 506.25
+Jasmine Rice: 218.50
+Brown Rice: 110.00
+Multigrain Bread: 133.00
+Evaporated Milk: 128.00
+Long Grain Rice: 56.55
+White Bread: 105.00
+White Sugar: 58.00
+Cucumber: 108.00
+Parmesan Cheese: 780.00
+Bell Pepper: 400.50
+Corn Oil: 125.00
+Bell Pepper: 423.00
+Canola Oil: 223.10
+Digestive Biscuit: 288.00
+Cream: 155.00
+Apple: 154.00
+Peanut Oil: 84.00
+Coconut Sugar: 455.00
+Tuna: 1566.00
+Spinach: 153.72
+Carrot: 91.50
+Sweet Potato: 98.00
+Lemon: 217.50
+Multigrain Bread: 302.25
+Basmati Rice: 244.75
+Sour Cream: 116.00
+Egg (Chicken): 12.60
+Potato: 50.40
+Onion: 148.00
+Short Grain Rice: 66.00
+Egg (Chicken): 16.60
+Wild Rice: 320.00
+Apple: 294.00
+Plum: 88.00
+Peas: 300.00
+Cheddar Cheese: 324.00
+Halibut: 280.00
+White Sugar: 76.00
+Eggplant: 291.00
+Green Tea: 512.00
+Lime: 26.60
+Avocado Oil: 240.00
+Tilapia: 700.00
+Jasmine Rice: 294.50
+Basmati Rice: 319.50
+Parmesan Cheese: 456.00
+Powdered Sugar: 211.20
+Sourdough Bread: 180.00
+Spinach: 220.00
+Cheddar Cheese: 540.00
+Cabbage: 84.60
+Avocado Oil: 300.00
+Papaya: 85.50
+
+(2).找出最暢銷
+商品名稱：Long Grain Rice
+銷售量：100
+
+(3).計算9折後的收入
+原始收入：344269.34
+9折後收入：309842.41
